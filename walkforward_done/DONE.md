@@ -2,3 +2,4 @@
 
 - pool_matrix_A_D.json  —  2026-12-02T14:36:01Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46884426431
 - pool_matrix_B.json  —  2026-12-02T15:07:32Z  (100 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46904484793
+- pool_matrix_C.json  —  2026-12-02T15:39:35Z  (100 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46910765476
