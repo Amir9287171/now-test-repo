@@ -1,0 +1,11 @@
+{
+ "file": "pool_matrix_chain.json",
+ "module": "walkforward_matrices:chain",
+ "tags": [
+  "wfn30_3_100_s1"
+ ],
+ "attempts": 1,
+ "stuck": false,
+ "last_failed_utc": "2026-12-03T01:02:09Z",
+ "run_url": "https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46993236628"
+}
