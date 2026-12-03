@@ -11,3 +11,4 @@
 - pool_matrix_chain_test.json  —  2026-12-03T01:22:07Z  (2 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47008401649
 - pool_matrix_regime_AD.json  —  2026-12-03T03:13:33Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47010970271
 - pool_matrix_regime_full.json  —  2026-12-03T05:51:59Z  (100 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47025991766
+- pool_matrix_regime_test.json  —  2026-12-03T05:56:41Z  (2 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47045711297
