@@ -27,3 +27,4 @@
 - pool_matrix_test.json  —  2026-12-03T06:08:49Z  (9 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47046294506
 - pool_matrix_trade_regime_AD.json  —  2026-12-04T11:58:26Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47311363543
 - pool_matrix_win24_AD.json  —  2026-12-04T13:51:08Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47329959537
+- pool_matrix_win36_AD.json  —  2026-12-04T15:42:35Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47347852988
