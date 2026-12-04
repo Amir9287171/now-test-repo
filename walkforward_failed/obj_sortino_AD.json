@@ -1,0 +1,11 @@
+{
+ "file": "pool_matrix_obj_sortino_AD.json",
+ "module": "walkforward_matrices:obj_sortino_AD",
+ "tags": [
+  "wds50_5_5_202409"
+ ],
+ "attempts": 1,
+ "stuck": false,
+ "last_failed_utc": "2026-12-04T09:45:14Z",
+ "run_url": "https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47293077482"
+}
