@@ -5,6 +5,7 @@
 - pool_matrix_C.json  —  2026-12-02T15:39:35Z  (100 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46910765476
 - pool_matrix_E.json  —  2026-12-02T22:15:08Z  (95 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46954142939
 - pool_matrix_bag5_AD.json  —  2026-12-05T19:36:03Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47537880798
+- pool_matrix_bag5_full.json  —  2026-12-05T23:04:53Z  (100 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47560531108
 - pool_matrix_base.json  —  2026-12-02T22:30:33Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46983027578
 - pool_matrix_base_all.json  —  2026-12-02T23:14:43Z  (100 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46985684271
 - pool_matrix_base_test.json  —  2026-12-02T23:17:29Z  (2 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/46992792491
