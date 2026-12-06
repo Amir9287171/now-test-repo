@@ -11,8 +11,8 @@
   "wdx250_5_5_201804",
   "wdx250_5_5_201805"
  ],
- "attempts": 1,
- "stuck": false,
- "last_failed_utc": "2026-12-06T16:56:28Z",
- "run_url": "https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47664625437"
+ "attempts": 2,
+ "stuck": true,
+ "last_failed_utc": "2026-12-06T16:58:27Z",
+ "run_url": "https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47676068382"
 }
