@@ -1,0 +1,18 @@
+{
+ "file": "pool_matrix_drop2_AD.json",
+ "module": "walkforward_matrices:drop2_AD",
+ "tags": [
+  "wax250_1_5_201802",
+  "wax250_1_5_201803",
+  "wax250_1_5_201804",
+  "wax250_1_5_201805",
+  "wdx250_5_5_201802",
+  "wdx250_5_5_201803",
+  "wdx250_5_5_201804",
+  "wdx250_5_5_201805"
+ ],
+ "attempts": 1,
+ "stuck": false,
+ "last_failed_utc": "2026-12-06T16:56:28Z",
+ "run_url": "https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47664625437"
+}
