@@ -28,6 +28,7 @@
 - pool_matrix_dyncoin3_AD.json  —  2026-12-06T18:48:45Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47676257352
 - pool_matrix_edge003_AD.json  —  2026-12-06T20:39:52Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47687540717
 - pool_matrix_edge006_AD.json  —  2026-12-06T22:31:19Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47699031394
+- pool_matrix_edge010_AD.json  —  2026-12-07T00:22:10Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47710605693
 - pool_matrix_fee05_AD.json  —  2026-12-03T18:56:02Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47157674641
 - pool_matrix_fee10_AD.json  —  2026-12-03T20:58:19Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47180418370
 - pool_matrix_fee10_full.json  —  2026-12-03T23:41:24Z  (100 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47201615036
