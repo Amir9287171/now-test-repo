@@ -35,6 +35,7 @@
 - pool_matrix_hold3.json  —  2026-12-04T01:36:06Z  (1 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47241001711
 - pool_matrix_iv_AD.json  —  2026-12-04T03:26:31Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47244840225
 - pool_matrix_iv_full.json  —  2026-12-04T06:04:40Z  (100 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47259205489
+- pool_matrix_maxopen3_AD.json  —  2026-12-07T02:12:48Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47721936901
 - pool_matrix_obj_green_AD.json  —  2026-12-04T07:55:00Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47278531733
 - pool_matrix_obj_sortino_AD.json  —  2026-12-04T09:57:27Z  (1 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47309464540
 - pool_matrix_regime_AD.json  —  2026-12-03T03:13:33Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47010970271
