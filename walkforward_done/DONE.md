@@ -56,6 +56,7 @@
 - pool_matrix_stack2_AD.json  —  2026-12-10T05:15:44Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/48464022326
 - pool_matrix_stack3_AD.json  —  2026-12-10T07:07:37Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/48478192543
 - pool_matrix_stack4_AD.json  —  2026-12-10T09:00:39Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/48492997894
+- pool_matrix_stack_AD.json  —  2026-12-10T10:54:24Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/48510143691
 - pool_matrix_test.json  —  2026-12-03T06:08:49Z  (9 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47046294506
 - pool_matrix_trade_bull_Dfull.json  —  2026-12-07T05:56:32Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47746601205
 - pool_matrix_trade_regime_AD.json  —  2026-12-04T11:58:26Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47311363543
