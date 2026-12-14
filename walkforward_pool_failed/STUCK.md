@@ -1,0 +1,3 @@
+# tagهای گیرکرده (بعد از تلاش دوباره هم شکست خوردند) — برای رفع دستی
+
+- pool_matrix_E.json: Swf30_3_100_201802, Swf30_3_100_201803, Swf30_3_100_201804, Swf30_3_100_201805  —  2026-12-14T15:28:53Z  https://github.com/pooreasde-stack/Test-repository/actions/runs/49321593001

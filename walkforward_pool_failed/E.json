@@ -5,12 +5,10 @@
   "Swf30_3_100_201802",
   "Swf30_3_100_201803",
   "Swf30_3_100_201804",
-  "Swf30_3_100_201805",
-  "Swf30_3_100_201806",
-  "Swf30_3_100_201807"
+  "Swf30_3_100_201805"
  ],
- "attempts": 1,
- "stuck": false,
- "last_failed_utc": "2026-12-14T15:26:09Z",
- "run_url": "https://github.com/pooreasde-stack/Test-repository/actions/runs/49313707319"
+ "attempts": 2,
+ "stuck": true,
+ "last_failed_utc": "2026-12-14T15:28:53Z",
+ "run_url": "https://github.com/pooreasde-stack/Test-repository/actions/runs/49321593001"
 }
