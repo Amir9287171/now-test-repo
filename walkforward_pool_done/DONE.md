@@ -12,3 +12,4 @@
 - pool_matrix_cal16_AD.json  —  2026-12-14T18:38:39Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49349186259
 - pool_matrix_cal8_AD.json  —  2026-12-14T19:51:53Z  (1 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49376050672
 - pool_matrix_calkeep30_AD.json  —  2026-12-14T21:08:38Z  (1 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49391619713
+- pool_matrix_cc_combo_D_1.json  —  2026-12-14T22:12:07Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49393262704
