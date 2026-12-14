@@ -5,3 +5,4 @@
 - pool_matrix_C.json  —  2026-12-14T14:49:37Z  (100 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49306872068
 - pool_matrix_E.json  —  2026-12-14T15:28:55Z  (2 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49321593001
 - pool_matrix_bag5_AD.json  —  2026-12-14T16:33:19Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49322191365
+- pool_matrix_bag5_full.json  —  2026-12-14T17:07:14Z  (100 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49336250194
