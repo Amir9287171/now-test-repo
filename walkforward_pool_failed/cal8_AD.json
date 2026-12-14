@@ -1,0 +1,11 @@
+{
+ "file": "pool_matrix_cal8_AD.json",
+ "module": "walkforward_matrices_pool:cal8_AD",
+ "tags": [
+  "Swdz850_5_5_202103"
+ ],
+ "attempts": 1,
+ "stuck": false,
+ "last_failed_utc": "2026-12-14T19:43:33Z",
+ "run_url": "https://github.com/pooreasde-stack/Test-repository/actions/runs/49362700087"
+}
