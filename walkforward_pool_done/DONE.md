@@ -2,3 +2,4 @@
 
 - pool_matrix_A_D.json  —  2026-12-14T13:44:29Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49288656130
 - pool_matrix_B.json  —  2026-12-14T14:16:50Z  (100 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49300400073
+- pool_matrix_C.json  —  2026-12-14T14:49:37Z  (100 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49306872068
