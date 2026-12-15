@@ -15,3 +15,4 @@
 - pool_matrix_cc_combo_D_1.json  —  2026-12-14T22:12:07Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49393262704
 - pool_matrix_cc_combo_D_2.json  —  2026-12-14T23:15:29Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49405827342
 - pool_matrix_cc_combo_D_3.json  —  2026-12-15T00:18:16Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49417447113
+- pool_matrix_cc_combo_D_4.json  —  2026-12-15T01:21:20Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49427795117
