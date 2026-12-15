@@ -1,0 +1,11 @@
+{
+ "file": "pool_matrix_chain.json",
+ "module": "walkforward_matrices_pool:chain",
+ "tags": [
+  "Swfn30_3_100_s1"
+ ],
+ "attempts": 1,
+ "stuck": false,
+ "last_failed_utc": "2026-12-15T05:12:39Z",
+ "run_url": "https://github.com/pooreasde-stack/Test-repository/actions/runs/49455242983"
+}
