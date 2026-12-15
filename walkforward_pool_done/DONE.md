@@ -24,3 +24,4 @@
 - pool_matrix_cointop10_AD.json  —  2026-12-15T08:21:17Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49486748240
 - pool_matrix_cointop5_AD.json  —  2026-12-15T09:24:30Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49496517275
 - pool_matrix_cooloff3_AD.json  —  2026-12-15T10:30:18Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49507336656
+- pool_matrix_daystop05_AD.json  —  2026-12-15T11:35:02Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49519209228
