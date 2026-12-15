@@ -27,3 +27,4 @@
 - pool_matrix_daystop05_AD.json  —  2026-12-15T11:35:02Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49519209228
 - pool_matrix_daystop1_AD.json  —  2026-12-15T12:39:42Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49530729603
 - pool_matrix_daystop1_AD_seed2.json  —  2026-12-15T13:45:11Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49542045671
+- pool_matrix_daystop1_cooloff3_AD.json  —  2026-12-15T14:49:58Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49554441382
