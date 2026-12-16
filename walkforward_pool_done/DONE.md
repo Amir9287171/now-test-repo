@@ -34,3 +34,4 @@
 - pool_matrix_daystop1_gap6_AD.json  —  2026-12-16T18:44:41Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49857119529
 - pool_matrix_daystop1_gcool_AD.json  —  2026-12-16T19:53:50Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49875587526
 - pool_matrix_daystop1_hold3_AD.json  —  2026-12-16T20:20:13Z  (68 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49890075983
+- pool_matrix_daystop1_mstop6_AD.json  —  2026-12-16T21:24:16Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49895593563
