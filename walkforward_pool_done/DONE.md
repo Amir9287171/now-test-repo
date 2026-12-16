@@ -36,3 +36,4 @@
 - pool_matrix_daystop1_hold3_AD.json  —  2026-12-16T20:20:13Z  (68 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49890075983
 - pool_matrix_daystop1_mstop6_AD.json  —  2026-12-16T21:24:16Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49895593563
 - pool_matrix_daystop1_pos55_AD.json  —  2026-12-16T22:28:40Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49908474027
+- pool_matrix_daystop1_weekend_AD.json  —  2026-12-16T23:32:00Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49921066305
