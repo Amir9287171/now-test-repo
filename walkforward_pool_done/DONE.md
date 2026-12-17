@@ -55,3 +55,4 @@
 - pool_matrix_gap24_AD.json  —  2026-12-17T16:06:30Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50082831045
 - pool_matrix_gap6_AD.json  —  2026-12-17T17:11:39Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50096282174
 - pool_matrix_gcool3_12_AD.json  —  2026-12-17T18:19:18Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50110574062
+- pool_matrix_hold3.json  —  2026-12-17T18:57:59Z  (102 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50124553517
