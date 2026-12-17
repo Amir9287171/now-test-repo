@@ -58,3 +58,4 @@
 - pool_matrix_hold3.json  —  2026-12-17T18:57:59Z  (102 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50124553517
 - pool_matrix_iv_AD.json  —  2026-12-17T20:02:18Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50132317763
 - pool_matrix_iv_full.json  —  2026-12-17T20:36:15Z  (100 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50145183812
+- pool_matrix_maxopen3_AD.json  —  2026-12-17T21:41:37Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50151860063
