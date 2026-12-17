@@ -11,8 +11,8 @@
   "Swdx250_5_5_201804",
   "Swdx250_5_5_201805"
  ],
- "attempts": 1,
- "stuck": false,
- "last_failed_utc": "2026-12-17T05:50:25Z",
- "run_url": "https://github.com/Amir10Ha/Test-repository/actions/runs/49978524375"
+ "attempts": 2,
+ "stuck": true,
+ "last_failed_utc": "2026-12-17T05:53:02Z",
+ "run_url": "https://github.com/Amir10Ha/Test-repository/actions/runs/49986914974"
 }
