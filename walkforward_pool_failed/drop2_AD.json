@@ -1,0 +1,18 @@
+{
+ "file": "pool_matrix_drop2_AD.json",
+ "module": "walkforward_matrices_pool:drop2_AD",
+ "tags": [
+  "Swax250_1_5_201802",
+  "Swax250_1_5_201803",
+  "Swax250_1_5_201804",
+  "Swax250_1_5_201805",
+  "Swdx250_5_5_201802",
+  "Swdx250_5_5_201803",
+  "Swdx250_5_5_201804",
+  "Swdx250_5_5_201805"
+ ],
+ "attempts": 1,
+ "stuck": false,
+ "last_failed_utc": "2026-12-17T05:50:25Z",
+ "run_url": "https://github.com/Amir10Ha/Test-repository/actions/runs/49978524375"
+}
