@@ -46,3 +46,4 @@
 - pool_matrix_dyn_AD.json  —  2026-12-17T06:56:28Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49987269681
 - pool_matrix_dyncoin3_AD.json  —  2026-12-17T07:59:07Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49996250250
 - pool_matrix_dyntop10_AD.json  —  2026-12-17T09:02:03Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50005599103
+- pool_matrix_edge003_AD.json  —  2026-12-17T10:05:25Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50016104408
