@@ -40,3 +40,4 @@
 - pool_matrix_daystop1_win24_AD.json  —  2026-12-17T00:36:32Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49932448335
 - pool_matrix_daystop2_AD.json  —  2026-12-17T01:39:01Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49942914632
 - pool_matrix_daystop3_AD.json  —  2026-12-17T02:41:21Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49952448588
+- pool_matrix_dirpick_AD.json  —  2026-12-17T03:45:23Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49961376216
