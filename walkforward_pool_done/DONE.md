@@ -44,3 +44,4 @@
 - pool_matrix_drop1_AD.json  —  2026-12-17T04:47:58Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49970224181
 - pool_matrix_drop2_AD.json  —  2026-12-17T05:53:04Z  (0 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49986914974
 - pool_matrix_dyn_AD.json  —  2026-12-17T06:56:28Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49987269681
+- pool_matrix_dyncoin3_AD.json  —  2026-12-17T07:59:07Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/49996250250
