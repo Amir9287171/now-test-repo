@@ -76,3 +76,4 @@
 - pool_matrix_trade_bull_Dfull.json  —  2026-12-18T11:34:56Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50276426474
 - pool_matrix_trade_regime_AD.json  —  2026-12-18T12:40:00Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50286905606
 - pool_matrix_weekend_AD.json  —  2026-12-18T13:58:46Z  (1 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50308641404
+- pool_matrix_win24_AD.json  —  2026-12-18T15:03:43Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50310239912
