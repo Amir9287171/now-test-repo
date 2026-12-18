@@ -70,3 +70,4 @@
 - pool_matrix_regime_test.json  —  2026-12-18T05:59:35Z  (2 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50235734386
 - pool_matrix_stack2_AD.json  —  2026-12-18T07:04:54Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50236396857
 - pool_matrix_stack3_AD.json  —  2026-12-18T08:09:33Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50245136701
+- pool_matrix_stack4_AD.json  —  2026-12-18T09:15:11Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50254211028
