@@ -73,3 +73,4 @@
 - pool_matrix_stack4_AD.json  —  2026-12-18T09:15:11Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50254211028
 - pool_matrix_stack_AD.json  —  2026-12-18T10:20:31Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50264355181
 - pool_matrix_test.json  —  2026-12-18T10:29:33Z  (9 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50274982037
+- pool_matrix_trade_bull_Dfull.json  —  2026-12-18T11:34:56Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50276426474
