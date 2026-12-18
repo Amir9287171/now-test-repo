@@ -1,0 +1,11 @@
+{
+ "file": "pool_matrix_daystop1_mstop6_AD.json",
+ "module": "walkforward_matrices:daystop1_mstop6_AD",
+ "tags": [
+  "wdD10y6050_5_5_202412"
+ ],
+ "attempts": 1,
+ "stuck": false,
+ "last_failed_utc": "2026-12-18T19:35:44Z",
+ "run_url": "https://github.com/Amir10Ha/Test-repository/actions/runs/50354056369"
+}
