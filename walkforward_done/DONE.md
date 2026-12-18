@@ -34,6 +34,7 @@
 - pool_matrix_daystop1_gap6_AD.json  —  2026-12-14T10:30:49Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49253800076
 - pool_matrix_daystop1_gcool_AD.json  —  2026-12-14T11:35:33Z  (200 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49265712548
 - pool_matrix_daystop1_hold3_AD.json  —  2026-12-14T12:01:20Z  (68 config)  https://github.com/pooreasde-stack/Test-repository/actions/runs/49277065386
+- pool_matrix_daystop1_mstop6_AD.json  —  2026-12-18T19:44:25Z  (1 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50373009217
 - pool_matrix_dirpick_AD.json  —  2026-12-09T13:49:15Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/48294994613
 - pool_matrix_drop1_AD.json  —  2026-12-06T15:04:14Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47652483053
 - pool_matrix_drop2_AD.json  —  2026-12-06T16:58:29Z  (0 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47676068382
