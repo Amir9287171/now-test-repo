@@ -66,3 +66,4 @@
 - pool_matrix_obj_sortino_AD.json  —  2026-12-18T03:02:02Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50205476741
 - pool_matrix_pos55_AD.json  —  2026-12-18T04:06:01Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50213987037
 - pool_matrix_regime_AD.json  —  2026-12-18T05:19:39Z  (1 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50230213961
+- pool_matrix_regime_full.json  —  2026-12-18T05:54:05Z  (100 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50231370071
