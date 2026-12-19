@@ -39,6 +39,7 @@
 - pool_matrix_daystop1_weekend_AD.json  —  2026-12-19T09:00:20Z  (1 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50467472926
 - pool_matrix_daystop1_win24_AD.json  —  2026-12-19T10:05:44Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50468205559
 - pool_matrix_daystop2_AD.json  —  2026-12-19T11:11:47Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50474228512
+- pool_matrix_daystop3_AD.json  —  2026-12-19T12:17:15Z  (200 config)  https://github.com/Amir10Ha/Test-repository/actions/runs/50480293442
 - pool_matrix_dirpick_AD.json  —  2026-12-09T13:49:15Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/48294994613
 - pool_matrix_drop1_AD.json  —  2026-12-06T15:04:14Z  (200 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47652483053
 - pool_matrix_drop2_AD.json  —  2026-12-06T16:58:29Z  (0 config)  https://github.com/lopeztresa168-hue/Test-repository/actions/runs/47676068382
