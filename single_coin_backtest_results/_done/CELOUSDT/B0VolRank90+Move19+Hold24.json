@@ -1,0 +1,17 @@
+{
+  "coin": "CELOUSDT",
+  "strategy": "B0VolRank90+Move19+Hold24.js",
+  "key": "B0VolRank90+Move19+Hold24",
+  "tfs": [
+    "5m",
+    "15m",
+    "30m",
+    "1h",
+    "4h",
+    "24h"
+  ],
+  "uploaded_at": "2026-12-26T04:08:16Z",
+  "run_id": "51884185324",
+  "chunks": 4,
+  "files": 213
+}
